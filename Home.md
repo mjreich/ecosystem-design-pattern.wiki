@@ -10,9 +10,3 @@ We have specific goals for the type of software we want to build.
 3. **Self-regulating**: we want our applications to understand their environment and dynamically adjust to changing needs.
 4. **Self-healing**: if something goes wrong, our applications should be resilient and adjust naturally without intervention.
 5. **Evolving over time**: most intriguingly, we would love our applications to get better over time, simply by existing.
-
-## Applications as ecosystems
-
-### Data as energy
-
-### Environmental constraints
