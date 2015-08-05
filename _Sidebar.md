@@ -1,4 +1,4 @@
-[Introduction](/)
+[Introduction](Home)
 
 [Ecosystems as a model](Ecosystems-as-a-model)
 
